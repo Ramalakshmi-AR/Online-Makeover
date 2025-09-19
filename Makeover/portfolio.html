@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beauty Services</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+       font-family: 'Roboto';
+    }
+
+    body {
+       background: #f5e6ef;
+    }
+
+
+    header {
+      background: #583150;
+      padding: 15px 50px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      color: gold;
+     
+     
+    }
+    .logo img{
+         width:120px;
+      height:120px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .search-box {
+      background: #fff;
+      width: 280px;
+      height:50px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      padding: 6px 12px;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      font-size: 14px;
+      padding: 5px;
+    }
+
+    .search-box button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+    }
+ @media (max-width: 600px) {
+     
+      ul,header{
+        display:flex;
+        flex-direction: column;
+        row-gap: 10px;
+      }
+      
+    }
+
+
+    .container{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap:15px;
+    }
+
+    .container img{
+        width:400px;
+        height:450px;
+    }
+     
+    footer {
+      background: #583150;
+      color: white;
+      padding: 40px 20px 20px;
+    }
+
+    .footer-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .footer-column {
+      flex: 1 1 220px;
+      margin: 10px;
+    }
+
+    .footer-column h3 {
+      margin-bottom: 15px;
+      font-size: 26px;
+     
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-column ul li {
+      margin: 8px 0;
+    }
+
+    .footer-column ul li a {
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+      font-size: 22px;
+    }
+
+    .footer-column ul li a:hover {
+      color: #FFD700; 
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+      display: flex;
+      align-items: center;
+    }
+
+   
+
+    .social-icons {
+      margin-top: 15px;
+    }
+
+    .social-icons a {
+      margin-right: 15px;
+      font-size: 26px;
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #FFD700;
+    }
+
+    .contact-info{
+        font-size: 22px;
+    }
+    .footer-bottom {
+        display: flex;
+      text-align: center;
+      padding: 15px 10px 0;
+      justify-content: space-between;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      margin-top: 20px;
+      font-size: 24px;
+    }
+
+  
+    @media (max-width: 768px) {
+      .footer-container {
+        flex-direction: column;
+        text-align: center;
+      }
+      .contact-info p {
+        justify-content: center;
+      }
+      .social-icons {
+        justify-content: center;
+      }
+      .container{
+        grid-template-columns: repeat(1,1fr);
+      }
+    }
+  </style>
+
+  </head>
+<body>
+
+
+  <header>
+    <div class="logo"><img src="9.png"></div>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="text" placeholder="Search">
+      <button><i class="fa fa-search" style="font-size:24px"></i></button>
+     
+    </div>
+     <a href="login.html"><i class="fa fa-user" aria-hidden="true" style="color:white; font-size: 24px;"></i></a>
+  </header><br><br>
+
+
+<div class="container">
+    <a href="package.html"><img src="4.jpeg" alt="makeup-women"></a>
+   <a href="package.html"> <img src="5.jpeg" alt="makeup-women"></a>
+    <a href="package.html"><img src="14.png" alt="makeup-women"></a>
+    <a href="package.html"><img src="7.jpg" alt="makeup-women"></a>
+    <a href="package.html"><img src="8.jpg" alt="makeup-women"></a>
+    <a href="package.html"><img src="29.jpg" alt="makeup-women"></a>
+    <a href="package.html"><img src="18.jpg" alt="makeup-women"></a>
+    <a href="package.html"><img src="19.jpg" alt="makeup-women"></a>
+    <a href="package.html"><img src="17.jpg" alt="makeup-women"></a>
+    <a href="package.html"><img src="28.jpg" alt="makeup-women"></a>
+    <a href="package.html"><img src="23.jpg" alt="makeup-women"></a>
+    <a href="package.html"><img src="26.jpg" alt="makeup-women"></a>
+    <a href="package.html"><img src="12.jpg" alt="makeup-women"></a>
+    <a href="package.html"><img src="13.jpg" alt="makeup-women"></a>
+    <a href="package.html"><img src="1.jpg" alt="makeup-women"></a>
+    </div>
+<br><br>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="service.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+     
+      <div class="footer-column">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Mission</a></li>
+          <li><a href="#">Integrations</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Industries</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Other Links</h3>
+        <ul>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Testimonials</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Cancellation and Refund</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+
+   
+      <div class="footer-column contact-info">
+        <h3>Contact Info</h3>
+        <p><i class="fa-solid fa-location-dot" style="font-size: 24px;"></i>&nbsp;&nbsp;8-2-686/DR/9, Banjara Hills, Hyderabad, <br>Telangana 500034</p><br>
+        <p><i class="fa-solid fa-phone" style="font-size: 24px;"></i>&nbsp;&nbsp;+91-869-011-0011</p><br>
+        <p><i class="fa-solid fa-envelope" style="font-size: 24px;"></i>&nbsp;&nbsp;bookingmyna@gmail.com</p>
+
+        
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2008–2025 Makeover booking service. All Rights Reserved
+      <div class="social-icons">
+          <a href="www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+          <a href="www.twitter.com"><i class="fa-brands fa-twitter"></i></a>
+          <a href="https://www.xmarksolutions.in/"><i class="fa-solid fa-xmark"></i></a>
+          <a href="www.facebook.com"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+    </div>
+  </footer>
+  </body>
+</html>
+

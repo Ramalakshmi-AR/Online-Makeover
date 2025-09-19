@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Section</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+   <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+       font-family: 'Roboto';
+    }
+
+    body {
+       background: #f5e6ef;
+    }
+
+
+    header {
+      background: #583150;
+      padding: 15px 50px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      color: gold;
+     
+     
+    }
+    .logo img{
+         width:120px;
+      height:120px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .search-box {
+      background: #fff;
+      width: 280px;
+      height:50px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      padding: 6px 12px;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      font-size: 14px;
+      padding: 5px;
+    }
+
+    .search-box button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+    }
+ @media (max-width: 600px) {
+     
+      ul,header{
+        display:flex;
+        flex-direction: column;
+        row-gap: 10px;
+      }
+      
+    }
+
+
+    .contact-section {
+      text-align: center;
+      padding: 40px 20px 0;
+    }
+
+    .contact-section h2 {
+      font-size: 36px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .contact-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      background: #e754c5;
+      color: black;
+      padding: 40px 20px;
+    }
+
+    .contact-box {
+      flex: 1 1 300px;
+      margin: 10px;
+    }
+
+    .contact-box h3 {
+      font-size: 30px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .contact-box p {
+      margin: 8px 0;
+      font-size: 24px;
+    }
+
+    .contact-box i {
+      margin-right: 8px;
+    }
+
+    .social-icons {
+      margin-top: 15px;
+    }
+
+    .social-icons a {
+      text-decoration: none;
+      color: black;
+      font-size: 26px;
+      margin: 0 10px;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: white;
+    }
+
+
+    @media (max-width: 768px) {
+      .contact-container {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+     .reach-section {
+      background: #e6d3e6;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .reach-section h2 {
+      font-size: 36px;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+    .reach-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .reach-form {
+      flex: 1 1 450px;
+      text-align: left;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 5px;
+      font-size: 22px;
+    }
+
+    input, textarea {
+      width: 100%;
+      border: none;
+      border-bottom: 2px solid black;
+      padding: 8px;
+      background: transparent;
+      font-size: 22px;
+      outline: none;
+    }
+
+    textarea {
+      resize: none;
+      height: 80px;
+    }
+
+    button {
+      background: #8f87f7;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 22px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #6a5acd;
+    }
+
+    .error {
+      color: red;
+      font-size: 16px;
+      margin-top: 5px;
+    }
+
+    .reach-map {
+      flex: 1 1 500px;
+      text-align: center;
+    }
+
+    .reach-map img {
+      width: 100%;
+      max-width: 550px;
+      border-radius: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .reach-container {
+        flex-direction: column;
+        text-align: center;
+      }
+      .reach-form { text-align: center; }
+      label { text-align: left; }
+    }
+
+    footer {
+      background: #583150;
+      color: white;
+      padding: 40px 20px 20px;
+    }
+
+    .footer-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .footer-column {
+      flex: 1 1 220px;
+      margin: 10px;
+    }
+
+    .footer-column h3 {
+      margin-bottom: 15px;
+      font-size: 26px;
+     
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-column ul li {
+      margin: 8px 0;
+    }
+
+    .footer-column ul li a {
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+      font-size: 22px;
+    }
+
+    .footer-column ul li a:hover {
+      color: #FFD700; 
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+      display: flex;
+      align-items: center;
+    }
+
+   
+
+    .social-icons {
+      margin-top: 15px;
+    }
+
+    .social-icons a {
+      margin-right: 15px;
+      font-size: 26px;
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #FFD700;
+    }
+
+    .contact-info{
+        font-size: 22px;
+    }
+    .footer-bottom {
+        display: flex;
+      text-align: center;
+      padding: 15px 10px 0;
+      justify-content: space-between;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      margin-top: 20px;
+      font-size: 24px;
+    }
+
+  
+    @media (max-width: 768px) {
+      .footer-container {
+        flex-direction: column;
+        text-align: center;
+      }
+      .contact-info p {
+        justify-content: center;
+      }
+      .social-icons {
+        justify-content: center;
+      }
+      .container{
+        grid-template-columns: repeat(1,1fr);
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo"><img src="9.png"></div>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="text" placeholder="Search">
+      <button><i class="fa fa-search" style="font-size:24px"></i></button>
+     
+    </div>
+     <a href="login.html"><i class="fa fa-user" aria-hidden="true" style="color:white; font-size: 24px;"></i></a>
+  </header><br><br>
+
+  <section class="contact-section">
+    <h2>CONTACT</h2>
+    <div class="contact-container">
+      
+
+      <div class="contact-box">
+        <h3><i class="fa-solid fa-location-dot"></i> Address</h3>
+        <p>8-2-686/DR/9, Banjara Hills,</p>
+        <p>Hyderabad, Telangana 500034</p>
+      </div>
+
+ 
+      <div class="contact-box">
+        <h3>Contact</h3>
+        <p><i class="fa-solid fa-phone"></i> Phone: 076740 83778</p>
+        <p><i class="fa-solid fa-envelope"></i> Email: Bookingmyna@Gmail.Com</p>
+        
+        <div class="social-icons">
+          <a href="www.facebook.com" style="color: black;" ><i class="fa-brands fa-facebook"></i></a>
+          <a href="www.twitter.com" style="color: black;"><i class="fa-brands fa-twitter"></i></a>
+          <a href="www.linkedin.com" style="color: black;"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="www.instagram.com" style="color: black;"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="contact-box">
+        <h3>Business Hours</h3>
+        <p><i class="fa-regular fa-clock"></i> Mon - Fri: 9:00 AM – 5:00 PM</p>
+        <p><i class="fa-regular fa-clock"></i> Saturday: 8:00 AM – 4:00 PM</p>
+        <p><i class="fa-regular fa-clock"></i> Sunday: Closed</p>
+      </div>
+    </div>
+  </section>
+
+   <section class="reach-section">
+    <h2>Reach Us</h2>
+    <div class="reach-container">
+
+      
+      <form class="reach-form" id="contactForm">
+        <div class="form-group">
+          <label for="fname">First Name</label>
+          <input type="text" id="fname" name="fname">
+          <div class="error" id="fnameError"></div>
+        </div>
+        
+        <div class="form-group">
+          <label for="lname">Last Name</label>
+          <input type="text" id="lname" name="lname">
+          <div class="error" id="lnameError"></div>
+        </div>
+        
+        <div class="form-group">
+          <label for="email">Email*</label>
+          <input type="email" id="email" name="email">
+          <div class="error" id="emailError"></div>
+        </div>
+        
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message"></textarea>
+          <div class="error" id="messageError"></div>
+        </div>
+        
+        <button type="submit">Send</button>
+      </form>
+
+      
+      <div class="reach-map">
+        <img src="map.png" alt="Map">
+      </div>
+
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="service.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+     
+      <div class="footer-column">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Mission</a></li>
+          <li><a href="#">Integrations</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Industries</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Other Links</h3>
+        <ul>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Testimonials</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Cancellation and Refund</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+
+   
+      <div class="footer-column contact-info">
+        <h3>Contact Info</h3>
+        <p><i class="fa-solid fa-location-dot" style="font-size: 24px;"></i>&nbsp;&nbsp;8-2-686/DR/9, Banjara Hills, Hyderabad, <br>Telangana 500034</p><br>
+        <p><i class="fa-solid fa-phone" style="font-size: 24px;"></i>&nbsp;&nbsp;+91-869-011-0011</p><br>
+        <p><i class="fa-solid fa-envelope" style="font-size: 24px;"></i>&nbsp;&nbsp;bookingmyna@gmail.com</p>     
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2008–2025 Makeover booking service. All Rights Reserved
+      <div class="social-icons">
+          <a href="www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+          <a href="www.twitter.com"><i class="fa-brands fa-twitter"></i></a>
+          <a href="https://www.xmarksolutions.in/"><i class="fa-solid fa-xmark"></i></a>
+          <a href="www.facebook.com"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+    </div>
+  </footer>
+
+ <script>
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault(); 
+      
+      let valid = true;
+
+      
+      const fname = document.getElementById("fname").value.trim();
+      const lname = document.getElementById("lname").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      
+      const fnameError = document.getElementById("fnameError");
+      const lnameError = document.getElementById("lnameError");
+      const emailError = document.getElementById("emailError");
+      const messageError = document.getElementById("messageError");
+
+      
+      fnameError.textContent = "";
+      lnameError.textContent = "";
+      emailError.textContent = "";
+      messageError.textContent = "";
+
+     
+      if (fname === "") {
+        fnameError.textContent = "First name is required";
+        valid = false;
+      }
+
+      
+      if (lname === "") {
+        lnameError.textContent = "Last name is required";
+        valid = false;
+      }
+
+      
+      const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+      if (email === "") {
+        emailError.textContent = "Email is required";
+        valid = false;
+      } else if (!email.match(emailPattern)) {
+        emailError.textContent = "Enter a valid email address";
+        valid = false;
+      }
+
+      
+      if (message.length < 10) {
+        messageError.textContent = "Message must be at least 10 characters";
+        valid = false;
+      }
+
+    
+      if (valid) {
+        alert("Form submitted successfully!");
+        document.getElementById("contactForm").reset();
+      }
+    });
+  </script>
+
+
+</body>
+</html>

@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Form</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+   <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+       font-family: 'Roboto';
+       font-size: 22px;
+    }
+
+    body {
+       background: #f5e6ef;
+    }
+
+
+    header {
+      background: #583150;
+      padding: 15px 50px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      color: gold;
+     
+     
+    }
+    .logo img{
+         width:120px;
+      height:120px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .search-box {
+      background: #fff;
+      width: 280px;
+      height:50px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      padding: 6px 12px;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      font-size: 14px;
+      padding: 5px;
+    }
+
+    .search-box button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+    }
+ @media (max-width: 600px) {
+     
+      ul,header{
+        display:flex;
+        flex-direction: column;
+        row-gap: 10px;
+      }
+      
+    }
+ 
+
+    .container {
+      max-width: 1300px;
+      margin: 30px auto;
+      display: flex;
+      gap: 20px;
+      background: #fff;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    
+    .form-section {
+      flex: 2;
+    }
+
+    .form-section h2 {
+      margin: 0 0 10px;
+      font-size: 20px;
+    }
+
+    .form-section p {
+      margin: 5px 0 15px;
+      font-size: 20px;
+      color: #555;
+    }
+
+    .login-box {
+      background: #d7d5d5;
+      padding: 10px;
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    .login-box a {
+      color: #0066cc;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 20px;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 20px;
+    }
+
+    textarea {
+      resize: none;
+      height: 80px;
+    }
+
+   
+    .details-section {
+      flex: 1;
+      border-left: 1px solid #ddd;
+      padding-left: 20px;
+      line-height: 1.6;
+      font-size: 20px;
+    }
+
+    .details-section h3 {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    .details-section p {
+      margin: 8px 0;
+      color: #333;
+    }
+
+    .book-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 20px;
+      background: #6c63ff;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 20px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .book-btn:hover {
+      background: #5548d6;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .details-section {
+        border-left: none;
+        padding-left: 0;
+        border-top: 1px solid #ddd;
+        padding-top: 20px;
+        font-size: 20px;
+      }
+    }
+
+  footer {
+      background: #583150;
+      color: white;
+      padding: 40px 20px 20px;
+    }
+
+    .footer-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .footer-column {
+      flex: 1 1 220px;
+      margin: 10px;
+    }
+
+    .footer-column h3 {
+      margin-bottom: 15px;
+      font-size: 26px;
+     
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-column ul li {
+      margin: 8px 0;
+    }
+
+    .footer-column ul li a {
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+      font-size: 22px;
+    }
+
+    .footer-column ul li a:hover {
+      color: #FFD700; 
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+      display: flex;
+      align-items: center;
+    }
+
+   
+
+    .social-icons {
+      margin-top: 15px;
+    }
+
+    .social-icons a {
+      margin-right: 15px;
+      font-size: 26px;
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #FFD700;
+    }
+
+    .contact-info{
+        font-size: 22px;
+    }
+    .footer-bottom {
+        display: flex;
+      text-align: center;
+      padding: 15px 10px 0;
+      justify-content: space-between;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      margin-top: 20px;
+      font-size: 24px;
+    }
+
+  
+    @media (max-width: 768px) {
+      .footer-container {
+        flex-direction: column;
+        text-align: center;
+      }
+      .contact-info p {
+        justify-content: center;
+      }
+      .social-icons {
+        justify-content: center;
+      }
+      .container{
+        grid-template-columns: repeat(1,1fr);
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+   <header>
+    <div class="logo"><img src="9.png"></div>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="text" placeholder="Search">
+      <button><i class="fa fa-search" style="font-size:24px"></i></button>
+    </div>
+     <a href="login.html"><i class="fa fa-user" aria-hidden="true" style="color:white; font-size: 24px;"></i></a>
+  </header><br><br>
+
+
+  <div class="container">
+   
+    <div class="form-section">
+      <p><a href="schedule.html" style="color:black; text-decoration: none;"> < Back</a></p>
+      <h2>Client Details</h2>
+      <p>Tell Us A Bit About Yourself</p>
+
+      <div class="login-box">
+        <strong>Already Have An Account? <a href="login.html">Log In</a> For Faster Booking.</strong>
+      </div>
+
+      <form id="bookingForm">
+        <label>Name *</label>
+        <input type="text" required>
+
+        <label>Email *</label>
+        <input type="email" required>
+
+        <label>Phone Number *</label>
+        <select>
+          <option value="+91">+91</option>
+        </select>
+        <input type="tel" required>
+
+        <label>Street *</label>
+        <input type="text" required>
+
+        <label>Apt. / Floor No.</label>
+        <input type="text">
+
+        <label>City *</label>
+        <input type="text" required>
+
+        <label>State</label>
+        <input type="text">
+
+        <label>Add Your Message</label>
+        <textarea></textarea>
+        <button type="submit" class="book-btn">Book Now</button>
+      </form>
+    </div>
+
+    
+    <div class="details-section">
+      <h3>Booking Details</h3>
+      <p><strong>Bridal Makeup Luxury Package</strong><br>
+        Rs 25000 Negotiable</p>
+
+      <p><strong>12 May 2025 at 2:30 AM</strong></p>
+      <p>Client’s Place<br>Admin<br>8 Hr</p><hr>
+
+      <h3>Payment Details</h3>
+      <p>Rs 25000 Negotiable</p><hr>
+
+      <p style="font-size: 20px; color: #666;">
+        By Completing Your Booking, You Agree To Receive Related SMS Notifications.
+      </p>
+
+      <button type="submit" class="book-btn">Book Now</button>
+    </div>
+  </div>
+
+
+   <footer>
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="service.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+     
+      <div class="footer-column">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Mission</a></li>
+          <li><a href="#">Integrations</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Industries</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h3>Other Links</h3>
+        <ul>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Testimonials</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Cancellation and Refund</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+
+   
+      <div class="footer-column contact-info">
+        <h3>Contact Info</h3>
+        <p><i class="fa-solid fa-location-dot" style="font-size: 24px;"></i>&nbsp;&nbsp;8-2-686/DR/9, Banjara Hills, Hyderabad, <br>Telangana 500034</p><br>
+        <p><i class="fa-solid fa-phone" style="font-size: 24px;"></i>&nbsp;&nbsp;+91-869-011-0011</p><br>
+        <p><i class="fa-solid fa-envelope" style="font-size: 24px;"></i>&nbsp;&nbsp;bookingmyna@gmail.com</p>     
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2008–2025 Makeover booking service. All Rights Reserved
+      <div class="social-icons">
+          <a href="www.instagram.com"><i class="fa-brands fa-instagram"></i></a>
+          <a href="www.twitter.com"><i class="fa-brands fa-twitter"></i></a>
+          <a href="https://www.xmarksolutions.in/"><i class="fa-solid fa-xmark"></i></a>
+          <a href="www.facebook.com"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+    </div>
+  </footer>
+
+   <script>
+    const form = document.getElementById("bookingForm");
+
+    form.addEventListener("submit", function(event) {
+      event.preventDefault(); 
+
+  
+      const inputs = form.querySelectorAll("input");
+      let allFilled = true;
+
+      inputs.forEach(input => {
+        if (input.value.trim() === "") {
+          allFilled = false;
+        }
+      });
+
+       if (allFilled) {
+        alert("Booked Successfully ✅");
+      } else {
+        alert("Please fill all fields ❌");
+      }
+    });
+  </script>
+
+
+</body>
+</html>
